@@ -1,0 +1,20 @@
+[
+  {
+    "durationHours": 2,
+    "maxEnergyMWh": 20,
+    "fee": 15,
+    "discountPercent": 20
+  },
+  {
+    "durationHours": 3,
+    "maxEnergyMWh": 25,
+    "fee": 25,
+    "discountPercent": 15
+  },
+  {
+    "durationHours": 4,
+    "maxEnergyMWh": 40,
+    "fee": 40.0,
+    "discountPercent": 18.5
+  }
+]
